@@ -3,7 +3,10 @@ const messageInput = document.getElementById("message");
 const API_BASE_URL='https://kelvin-ai-assistant-node-1.onrender.com';
 async function sendMessage(msg = null) {
   const message = msg || messageInput.value;
-  if (!message) return;
+  if (!message){
+    alert("Please Enter the message in the textbox!!")
+    return
+  }
 
   // Show user message
   chatBox.innerHTML += `<div class="msg user"><strong>You:</strong> ${message}</div>`;
